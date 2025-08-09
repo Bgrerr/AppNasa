@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API NASA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Ejemplo de uso API NASA</h1>
+    <section id="apod">
+        <h2>Imagen del Día</h2>
+        <button class="desplegable">Ver más</button>
+        <div class="contenido">
+            <p id="apod-description"></p>
+            <div id="apod-result"></div>
+        </div>
+    </section>
+    <section id="wms">
+        <h2>WMS</h2>
+        <h3>Mapa de Superficie de Marte</h3>
+        <button class="desplegable">Ver más</button>
+        <div class="contenido">
+            <p id="wms-description"></p>
+            <div id="wms-result"></div>
+        </div>
+    </section>
+    <section id="mars-rovers">
+        <h2>Mars Rovers</h2>
+        <h3>Rover Perseverance</h3>
+        <button class="desplegable">Ver más</button>
+        <div class="contenido">
+            <p id="mars-rovers-description"></p>
+            <input type="number" id="mars-sol1" placeholder="Ingresa Sol (día marciano)" />
+            <input type="number" id="mars-sol2" placeholder="Ingresa Sol (día marciano)" />
+            <input type="number" id="mars-sol3" placeholder="Ingresa Sol (día marciano)" />
+            <button onclick="marsRovers()">Buscar</button>
+            <div id="mars-rovers-result"></div>
+        </div>
+    </section>
+    <section id="tech-transfer">
+        <h2>TechTransfer</h2>
+        <h3>Transferencia de Tecnología</h3>
+        <button class="desplegable">Ver más</button>
+        <div class="contenido">
+            <p id="tech-transfer-description"></p>
+            <div id="tech-transfer-result"></div>
+        </div>
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
